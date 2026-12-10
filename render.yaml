@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: meso-pagina
+    runtime: static
+    branch: main
+    buildCommand: mkdir -p dist && cp -r index.html materias.js assets planes formatos dist/
+    staticPublishPath: ./dist
